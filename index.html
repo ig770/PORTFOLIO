@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ibin P George | AI/ML & Full-Stack Developer</title>
+  <meta name="description" content="Ibin P George builds AI-powered applications: computer vision, deep learning and full-stack web development with Python, PyTorch, YOLOv8, Django and React." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">Ibin<sup>®</sup></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <!-- Full-screen menu -->
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <nav class="overlay-links">
+      <a href="#home">Home <span>+</span></a>
+      <a href="#about">About <span>+</span></a>
+      <a href="#services">Skills <span>+</span></a>
+      <a href="#projects">Projects <span>+</span></a>
+      <a href="#journey">Journey <span>+</span></a>
+      <a href="#contact">Contact <span>+</span></a>
+    </nav>
+    <div class="overlay-info">
+      <p class="o-label">Email</p>
+      <a href="mailto:ibinpgeorge@gmail.com" class="o-big">ibinpgeorge@gmail.com</a>
+      <p class="o-label">Based in</p>
+      <p class="o-big">Kerala, India</p>
+      <p class="o-label">Available for</p>
+      <p class="o-big">Entry-level roles · Remote · Relocation</p>
+      <a href="https://linkedin.com/in/ibin-p-george" target="_blank" rel="noopener" class="o-link">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true">
+        <i style="--x:25%"></i><i style="--x:50%"></i><i style="--x:75%"></i>
+        <b style="--y:33%"></b><b style="--y:66%"></b>
+      </div>
+      <div class="hero-ghost" aria-hidden="true">IBIN</div>
+
+      <p class="hero-tag">I build AI-powered applications that see, predict and keep people safe.</p>
+
+      <div class="portrait">
+        <img src="images/profile.png" alt="Ibin P George" onerror="this.parentElement.classList.add('empty');this.remove()" />
+        <div class="portrait-fallback" aria-hidden="true"><span>IG</span></div>
+      </div>
+
+      <a href="#p-attendance" class="float-card">
+        <div class="fc-img">
+          <svg viewBox="0 0 200 150" aria-hidden="true">
+            <rect width="200" height="150" fill="#1b1b1b"/>
+            <rect y="96" width="200" height="54" fill="#262626"/>
+            <polygon points="30,104 172,100 196,146 6,148" fill="rgba(239,79,31,.18)" stroke="#ef4f1f" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <g transform="translate(86 38)">
+              <rect x="6" y="56" width="9" height="34" rx="4" fill="#3a3a3a"/><rect x="18" y="56" width="9" height="34" rx="4" fill="#3a3a3a"/>
+              <rect x="0" y="24" width="33" height="40" rx="9" fill="#ff8a1f"/><rect x="0" y="40" width="33" height="3" fill="#fff3c4"/>
+              <circle cx="16.5" cy="13" r="10" fill="#a86f48"/><path d="M5 12a11.5 11.5 0 0 1 23 0z" fill="#ffc928"/>
+            </g>
+            <rect x="80" y="24" width="46" height="108" fill="none" stroke="#fff" stroke-width="1.5"/>
+            <rect x="80" y="14" width="44" height="10" fill="#fff"/><text x="83" y="22" font-size="7" font-family="Inter" font-weight="600">person .97</text>
+            <rect x="86" y="28" width="34" height="20" fill="none" stroke="#39d98a" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="fc-meta"><span><i class="dot"></i>Smart Attendance</span><span>/AI·ML</span></div>
+      </a>
+
+      <div class="hero-bottom">
+        <p class="year">©2026</p>
+        <h1 class="hero-name"><span>IBIN</span> <span>GEORGE</span></h1>
+      </div>
+
+      <a href="#contact" class="talk-card">
+        <div class="tc-avatar"><img src="images/profile.png" alt="" onerror="this.remove()" /><span>IG</span></div>
+        <div class="tc-text"><p class="tc-small">Let's talk</p><p class="tc-name">Ibin P George</p><p class="tc-role">AI/ML · Full-Stack Developer</p></div>
+        <span class="tc-arrow">↗</span>
+      </a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <section class="marquee-wrap" aria-label="Technologies">
+      <p class="mq-label">Building with</p>
+      <div class="marquee">
+        <div class="mq-track">
+          <span>Python</span><span>PyTorch</span><span>YOLOv8</span><span>OpenCV</span><span>Django REST</span><span>React</span><span>MySQL</span><span>TypeScript</span><span>Pandas</span><span>NumPy</span><span>PHP</span><span>Tailwind CSS</span>
+          <span aria-hidden="true">Python</span><span aria-hidden="true">PyTorch</span><span aria-hidden="true">YOLOv8</span><span aria-hidden="true">OpenCV</span><span aria-hidden="true">Django REST</span><span aria-hidden="true">React</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">Pandas</span><span aria-hidden="true">NumPy</span><span aria-hidden="true">PHP</span><span aria-hidden="true">Tailwind CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT / IMPACT ================= -->
+    <section class="sec about" id="about">
+      <div class="container">
+        <span class="chip"><i class="dot"></i>About me</span>
+        <div class="about-grid">
+          <h2 class="display blur-in">Building AI <span class="g">that works in</span> the real world</h2>
+          <div class="about-side reveal">
+            <div class="about-img">
+              <img src="images/about.jpg" alt="Ibin at work" onerror="this.parentElement.classList.add('empty');this.remove()" />
+              <div class="img-fallback"><span>Add images/about.jpg</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="about-row">
+          <p class="about-text reveal">I'm Ibin, an <strong>MCA graduate (2026)</strong> from Mar Thoma Institute of Information Technology, University of Kerala. I build end-to-end systems that combine <strong>PyTorch deep learning</strong>, <strong>YOLOv8 computer vision</strong> and <strong>face recognition</strong> with <strong>Django and React</strong>. Next, I want to build GenAI business solutions and agentic workflows.</p>
+          <div class="stats reveal">
+            <div class="stat"><b data-count="2">0</b><span>End-to-end projects</span></div>
+            <div class="stat"><b data-count="2">0</b><span>Internships</span></div>
+            <div class="stat"><b data-count="4">0</b><span>Certifications</span></div>
+            <div class="stat"><b data-count="35">0</b><span>Test cases written</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES / SKILLS ================= -->
+    <section class="sec services" id="services">
+      <div class="container">
+        <span class="chip"><i class="dot"></i>What I do</span>
+        <h2 class="display blur-in">Powerful skills <span class="g">for intelligent</span> products</h2>
+
+        <div class="svc">
+          <p class="svc-num"><i class="dot"></i>001</p>
+          <div class="svc-body">
+            <h3>Machine Learning</h3>
+            <p>Training deep-learning models that learn from real data and turn it into decisions people can act on.</p>
+            <ul class="tags"><li>PyTorch</li><li>LSTM forecasting</li><li>Predictive analytics</li><li>Pandas &amp; NumPy</li><li>Model evaluation (P / R / F1)</li></ul>
+          </div>
+          <div class="svc-art">
+            <svg viewBox="0 0 320 200" aria-hidden="true">
+              <rect width="320" height="200" rx="10" fill="#f4e3dc"/>
+              <g stroke="#e6c9bd" stroke-width="1"><line x1="30" y1="50" x2="290" y2="50"/><line x1="30" y1="95" x2="290" y2="95"/><line x1="30" y1="140" x2="290" y2="140"/></g>
+              <polyline points="30,150 70,132 110,140 150,104 190,114 210,96" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+              <polyline points="210,96 250,78 290,62" fill="none" stroke="#ef4f1f" stroke-width="4" stroke-dasharray="9 8" stroke-linecap="round"/>
+              <circle cx="210" cy="96" r="7" fill="#ef4f1f"/>
+              <rect x="30" y="18" width="110" height="22" rx="11" fill="#111"/><text x="44" y="33" fill="#fff" font-size="11" font-family="Inter" font-weight="600">LSTM forecast</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="svc">
+          <p class="svc-num"><i class="dot"></i>002</p>
+          <div class="svc-body">
+            <h3>Computer Vision</h3>
+            <p>Detection and recognition pipelines that check identity and safety from a live camera feed.</p>
+            <ul class="tags"><li>YOLOv8</li><li>OpenCV</li><li>Face recognition</li><li>Liveness detection</li><li>HSV colour analysis</li></ul>
+          </div>
+          <div class="svc-art">
+            <svg viewBox="0 0 320 200" aria-hidden="true">
+              <rect width="320" height="200" rx="10" fill="#1b1b1b"/>
+              <circle cx="160" cy="88" r="44" fill="#a86f48"/>
+              <path d="M120 74a40 40 0 0 1 80 0c0-30-18-46-40-46s-40 16-40 46z" fill="#2b2b2b"/>
+              <path d="M108 200c4-40 26-58 52-58s48 18 52 58z" fill="#ef4f1f"/>
+              <rect x="106" y="34" width="108" height="112" fill="none" stroke="#39d98a" stroke-width="3"/>
+              <g fill="#39d98a"><circle cx="144" cy="84" r="3"/><circle cx="176" cy="84" r="3"/><circle cx="160" cy="100" r="3"/><circle cx="148" cy="114" r="3"/><circle cx="172" cy="114" r="3"/></g>
+              <rect x="106" y="14" width="120" height="20" fill="#39d98a"/><text x="114" y="28" font-size="11" font-family="Inter" font-weight="700" fill="#0b2a1a">live · match 0.94</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="svc">
+          <p class="svc-num"><i class="dot"></i>003</p>
+          <div class="svc-body">
+            <h3>Full-Stack Development</h3>
+            <p>Secure, role-based web applications from database schema to REST API to a clean front end.</p>
+            <ul class="tags"><li>Django REST Framework</li><li>React</li><li>JWT auth</li><li>MySQL schema design</li><li>PHP &amp; Bootstrap</li></ul>
+          </div>
+          <div class="svc-art">
+            <svg viewBox="0 0 320 200" aria-hidden="true">
+              <rect width="320" height="200" rx="10" fill="#efefed"/>
+              <rect x="20" y="20" width="280" height="160" rx="8" fill="#fff" stroke="#ddd"/>
+              <rect x="20" y="20" width="280" height="22" rx="8" fill="#111"/>
+              <g fill="#ef4f1f"><circle cx="34" cy="31" r="3.5"/></g><g fill="#888"><circle cx="46" cy="31" r="3.5"/><circle cx="58" cy="31" r="3.5"/></g>
+              <rect x="34" y="56" width="56" height="112" rx="5" fill="#f3f3f1"/>
+              <rect x="100" y="56" width="90" height="46" rx="6" fill="#ef4f1f"/><rect x="198" y="56" width="88" height="46" rx="6" fill="#111"/>
+              <text x="110" y="84" font-size="16" font-family="Inter Tight" font-weight="800" fill="#fff">GET /api</text>
+              <text x="208" y="84" font-size="16" font-family="Inter Tight" font-weight="800" fill="#fff">200 OK</text>
+              <g fill="#e7e7e4"><rect x="100" y="112" width="186" height="12" rx="4"/><rect x="100" y="132" width="150" height="12" rx="4"/><rect x="100" y="152" width="170" height="12" rx="4"/></g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="sec projects" id="projects">
+      <div class="container">
+        <span class="chip"><i class="dot"></i>Portfolio</span>
+        <div class="proj-head">
+          <h2 class="display blur-in">Selected <span class="g">projects.</span></h2>
+          <p class="proj-intro reveal">Two end-to-end builds, from requirements, UML and DFD design through implementation to unit, integration and system testing.</p>
+        </div>
+
+        <!-- Project 1 -->
+        <article class="project" id="p-attendance">
+          <div class="project-visual reveal">
+            <img class="shot" src="images/attendance.png" alt="Smart AI Attendance System dashboard" onerror="this.remove()" />
+            <svg class="mock" viewBox="0 0 800 500" aria-label="Illustration of the attendance dashboard with a geofence map, forecast chart and PPE alerts">
+              <rect width="800" height="500" fill="#ef4f1f"/>
+              <rect x="50" y="44" width="700" height="420" rx="14" fill="#fff"/>
+              <rect x="50" y="44" width="700" height="34" rx="14" fill="#111"/><rect x="50" y="64" width="700" height="14" fill="#111"/>
+              <circle cx="72" cy="61" r="5" fill="#ef4f1f"/><circle cx="90" cy="61" r="5" fill="#666"/><circle cx="108" cy="61" r="5" fill="#666"/>
+              <text x="320" y="66" fill="#bbb" font-size="13" font-family="Inter">smart-attendance / supervisor</text>
+              <rect x="50" y="78" width="140" height="386" fill="#f3f3f1"/>
+              <g font-family="Inter" font-size="13" fill="#555"><text x="72" y="116" fill="#111" font-weight="700">Dashboard</text><text x="72" y="146">Attendance</text><text x="72" y="176">Geofences</text><text x="72" y="206">PPE alerts</text><text x="72" y="236">Forecasts</text><text x="72" y="266">Employees</text></g>
+              <rect x="60" y="100" width="4" height="22" fill="#ef4f1f"/>
+              <g font-family="Inter Tight">
+                <rect x="210" y="96" width="166" height="80" rx="10" fill="#f3f3f1"/><text x="226" y="122" font-size="12" fill="#777" font-family="Inter">Checked in</text><text x="226" y="160" font-size="30" font-weight="800">142</text>
+                <rect x="392" y="96" width="166" height="80" rx="10" fill="#f3f3f1"/><text x="408" y="122" font-size="12" fill="#777" font-family="Inter">Absence risk</text><text x="408" y="160" font-size="30" font-weight="800" fill="#ef4f1f">8%</text>
+                <rect x="574" y="96" width="160" height="80" rx="10" fill="#111"/><text x="590" y="122" font-size="12" fill="#aaa" font-family="Inter">PPE alerts</text><text x="590" y="160" font-size="30" font-weight="800" fill="#fff">3</text>
+              </g>
+              <rect x="210" y="192" width="260" height="254" rx="10" fill="#e9efe6"/>
+              <g stroke="#d6dfd2" stroke-width="6" fill="none"><path d="M210 300h260M300 192v254M420 192v254"/></g>
+              <polygon points="250,236 420,226 446,388 232,404" fill="rgba(239,79,31,.15)" stroke="#ef4f1f" stroke-width="3" stroke-dasharray="10 7"/>
+              <g fill="#111"><circle cx="300" cy="300" r="7"/><circle cx="350" cy="340" r="7"/><circle cx="380" cy="270" r="7"/></g>
+              <circle cx="455" cy="230" r="7" fill="#ef4f1f"/><text x="226" y="430" font-size="12" font-family="Inter" font-weight="600">Geofence · Site A</text>
+              <rect x="486" y="192" width="248" height="254" rx="10" fill="#f3f3f1"/>
+              <text x="502" y="218" font-size="12" font-family="Inter" font-weight="600">Workforce demand · next 7 days</text>
+              <g fill="#111"><rect x="506" y="330" width="18" height="90" rx="3"/><rect x="534" y="300" width="18" height="120" rx="3"/><rect x="562" y="318" width="18" height="102" rx="3"/><rect x="590" y="286" width="18" height="134" rx="3"/></g>
+              <g fill="#ef4f1f" opacity=".85"><rect x="618" y="270" width="18" height="150" rx="3"/><rect x="646" y="292" width="18" height="128" rx="3"/><rect x="674" y="262" width="18" height="158" rx="3"/></g>
+              <line x1="612" y1="240" x2="612" y2="424" stroke="#999" stroke-dasharray="4 4"/><text x="620" y="252" font-size="11" font-family="Inter" fill="#ef4f1f" font-weight="600">LSTM forecast</text>
+            </svg>
+            <span class="pv-badge">Main project</span>
+          </div>
+
+          <div class="project-info">
+            <div class="pi-top">
+              <p class="pi-kicker"><i class="dot"></i>AI · Computer Vision · Full-Stack</p>
+              <h3>Geofence-Based Smart AI Attendance System</h3>
+              <p class="pi-lead">A role-based platform for employees, supervisors and admins. Every check-in is verified by location and face, the camera checks safety gear, and an LSTM model predicts who is likely to be absent.</p>
+            </div>
+            <ul class="features">
+              <li><b>GPS geofencing</b><span>Haversine distance and point-in-polygon checks stop proxy attendance.</span></li>
+              <li><b>LSTM forecasting</b><span>PyTorch model learns per-employee history to forecast absenteeism risk and shift-wise demand, with on-demand retraining reporting precision, recall and F1.</span></li>
+              <li><b>PPE detection</b><span>YOLOv8 person detector plus HSV colour analysis flags missing helmets and safety vests and raises alerts.</span></li>
+              <li><b>Face &amp; anti-spoofing</b><span>Face recognition with blink-based liveness and velocity-based GPS-spoofing detection.</span></li>
+            </ul>
+            <div class="pi-foot">
+              <dl class="pi-stats"><div><dt>3</dt><dd>User roles</dd></div><div><dt>17</dt><dd>DB tables</dd></div><div><dt>16</dt><dd>Test cases</dd></div></dl>
+              <ul class="tags dark"><li>Python</li><li>Django REST</li><li>PyTorch</li><li>YOLOv8</li><li>OpenCV</li><li>React</li><li>MySQL</li><li>JWT</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project flip" id="p-ev">
+          <div class="project-visual reveal">
+            <img class="shot" src="images/ev.png" alt="EV Charging Slot Booking System" onerror="this.remove()" />
+            <svg class="mock" viewBox="0 0 800 500" aria-label="Illustration of the EV charging app with a station map and slot booking panel">
+              <rect width="800" height="500" fill="#111"/>
+              <rect x="50" y="44" width="700" height="420" rx="14" fill="#fff"/>
+              <rect x="50" y="44" width="430" height="420" rx="14" fill="#e9efe6"/><rect x="460" y="44" width="20" height="420" fill="#e9efe6"/>
+              <g stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"><path d="M50 200c120 10 220-60 430-30"/><path d="M200 44c10 120 70 240 40 420"/><path d="M50 360c160-30 260 20 430-20"/></g>
+              <circle cx="260" cy="250" r="90" fill="rgba(239,79,31,.12)" stroke="#ef4f1f" stroke-width="2" stroke-dasharray="6 6"/>
+              <g transform="translate(260 252)"><circle r="12" fill="#111"/><circle r="4" fill="#fff"/></g>
+              <g fill="#ef4f1f">
+                <path transform="translate(320 212)" d="M0 0c-10-13-16-20-16-29a16 16 0 0 1 32 0c0 9-6 16-16 29z"/>
+                <path transform="translate(204 300)" d="M0 0c-10-13-16-20-16-29a16 16 0 0 1 32 0c0 9-6 16-16 29z"/>
+                <path transform="translate(380 130)" d="M0 0c-10-13-16-20-16-29a16 16 0 0 1 32 0c0 9-6 16-16 29z"/>
+              </g>
+              <g fill="#fff" font-family="Inter Tight" font-weight="800" font-size="14"><text x="314" y="190">⚡</text><text x="198" y="278">⚡</text><text x="374" y="108">⚡</text></g>
+              <g font-family="Inter">
+                <text x="508" y="92" font-size="13" fill="#777">Nearby station</text>
+                <text x="508" y="122" font-size="22" font-family="Inter Tight" font-weight="800">GreenCharge Hub</text>
+                <text x="508" y="146" font-size="13" fill="#777">1.2 km · 4 chargers</text>
+                <text x="508" y="190" font-size="13" font-weight="600">Pick a slot</text>
+                <rect x="508" y="204" width="104" height="40" rx="8" fill="#f3f3f1"/><text x="530" y="229" font-size="14">09:00</text>
+                <rect x="622" y="204" width="104" height="40" rx="8" fill="#111"/><text x="644" y="229" font-size="14" fill="#fff">10:30 ✓</text>
+                <rect x="508" y="254" width="104" height="40" rx="8" fill="#f3f3f1" opacity=".45"/><text x="522" y="279" font-size="13" fill="#999">Booked</text>
+                <rect x="622" y="254" width="104" height="40" rx="8" fill="#f3f3f1"/><text x="644" y="279" font-size="14">13:00</text>
+                <rect x="508" y="380" width="218" height="48" rx="10" fill="#ef4f1f"/><text x="568" y="410" font-size="15" font-weight="600" fill="#fff">Confirm booking</text>
+              </g>
+            </svg>
+            <span class="pv-badge">Mini project</span>
+          </div>
+
+          <div class="project-info">
+            <div class="pi-top">
+              <p class="pi-kicker"><i class="dot"></i>Web Application · PHP</p>
+              <h3>EV Charging Slot Booking &amp; Management System</h3>
+              <p class="pi-lead">A platform for finding nearby EV charging stations and reserving time slots, built around convenience and accessibility for drivers.</p>
+            </div>
+            <ul class="features">
+              <li><b>Nearby search</b><span>Drivers find charging stations close to their location.</span></li>
+              <li><b>Smart booking</b><span>Time-slot reservations with duplicate-booking prevention.</span></li>
+              <li><b>Admin &amp; rental</b><span>An admin dashboard for managing stations, plus an EV car rental module.</span></li>
+              <li><b>Security testing</b><span>Test cases include SQL-injection and unauthorized-access checks.</span></li>
+            </ul>
+            <div class="pi-foot">
+              <dl class="pi-stats"><div><dt>7</dt><dd>DB tables</dd></div><div><dt>19</dt><dd>Test cases</dd></div><div><dt>2</dt><dd>Modules</dd></div></dl>
+              <ul class="tags dark"><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>JavaScript</li></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="sec process">
+      <div class="container">
+        <span class="chip"><i class="dot"></i>My process</span>
+        <h2 class="display blur-in">From idea <span class="g">to tested</span> product</h2>
+        <ol class="steps">
+          <li class="reveal"><span class="st-n">01</span><h3>Understand</h3><p>Gather requirements and define the roles, rules and data the system needs.</p></li>
+          <li class="reveal"><span class="st-n">02</span><h3>Design</h3><p>Model the system with UML and DFDs and design a normalised database schema.</p></li>
+          <li class="reveal"><span class="st-n">03</span><h3>Build &amp; train</h3><p>Implement the API and front end, then train and integrate the ML models.</p></li>
+          <li class="reveal"><span class="st-n">04</span><h3>Test</h3><p>Unit, integration and system testing, including security checks, before release.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+    <section class="sec achieve">
+      <div class="container">
+        <span class="chip dark"><i class="dot"></i>Certifications</span>
+        <h2 class="display light blur-in">Ibin® <span class="g">credentials</span></h2>
+        <div class="certs">
+          <div class="cert reveal">
+            <div class="cert-ic"><svg viewBox="0 0 40 40"><path d="M20 6c-7 0-7 3-7 5v4h8v2H9c-3 0-5 3-5 7s2 7 5 7h3v-5c0-3 2-5 5-5h7c3 0 5-2 5-5v-5c0-3-3-5-9-5z"/><circle cx="16" cy="10" r="1.6" fill="#111"/></svg></div>
+            <div><h3>Python Programming</h3><dl><div><dt>Issued by</dt><dd>NSDC</dd></div><div><dt>Area</dt><dd>Programming</dd></div></dl></div>
+          </div>
+          <div class="cert reveal">
+            <div class="cert-ic"><svg viewBox="0 0 40 40"><path d="M12 28h17a7 7 0 0 0 0-14 9 9 0 0 0-17 2 6 6 0 0 0 0 12z"/></svg></div>
+            <div><h3>AWS Fundamentals</h3><dl><div><dt>Issued by</dt><dd>Coursera</dd></div><div><dt>Area</dt><dd>Cloud</dd></div></dl></div>
+          </div>
+          <div class="cert reveal">
+            <div class="cert-ic"><svg viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="15" ry="6"/><ellipse cx="20" cy="20" rx="15" ry="6" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="15" ry="6" transform="rotate(-60 20 20)"/></svg></div>
+            <div><h3>Full Stack Web Development (MERN)</h3><dl><div><dt>Issued by</dt><dd>Udemy</dd></div><div><dt>Area</dt><dd>Web</dd></div></dl></div>
+          </div>
+          <div class="cert reveal">
+            <div class="cert-ic"><svg viewBox="0 0 40 40"><path d="M15 6h10M17 6v10L8 32a3 3 0 0 0 3 4h18a3 3 0 0 0 3-4l-9-16V6"/></svg></div>
+            <div><h3>Software Testing</h3><dl><div><dt>Issued by</dt><dd>AY Tech</dd></div><div><dt>Area</dt><dd>Quality</dd></div></dl></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="sec journey" id="journey">
+      <div class="container">
+        <span class="chip"><i class="dot"></i>Career journey</span>
+        <h2 class="display blur-in">Learning <span class="g">by building</span></h2>
+        <div class="jr-grid">
+          <div>
+            <h3 class="jr-h">Experience</h3>
+            <div class="jr-item reveal"><p class="jr-when">3 months</p><div><h4>Intern — Octal Technologies</h4><p class="jr-where">Adoor, Kerala</p><p>Secure system development: authentication and access control, and implementing and testing encryption for secure data handling.</p></div></div>
+            <div class="jr-item reveal"><p class="jr-when">6 months</p><div><h4>Intern — Livewire Center</h4><p class="jr-where">Kottarakkara, Kerala</p><p>Structured Python training in syntax, data structures and OOP; built standalone applications.</p></div></div>
+          </div>
+          <div>
+            <h3 class="jr-h">Education</h3>
+            <div class="jr-item reveal"><p class="jr-when">2024 – 2026</p><div><h4>Master of Computer Applications</h4><p class="jr-where">Mar Thoma Institute of IT, Ayur · University of Kerala</p></div></div>
+            <div class="jr-item reveal"><p class="jr-when">B.Sc.</p><div><h4>Physics</h4><p class="jr-where">Christian College, Chengannur · University of Kerala</p></div></div>
+            <div class="jr-item reveal"><p class="jr-when">HSE</p><div><h4>Higher Secondary, Computer Science</h4><p class="jr-where">St. Mary's HSS, Kizhakkekara</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="sec faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="chip"><i class="dot"></i>FAQ</span>
+          <h2 class="display blur-in">Frequent <span class="g">questions</span></h2>
+        </div>
+        <div class="faq-list">
+          <details open><summary>1. What roles are you looking for?</summary><p>Entry-level software engineering, full-stack and AI/ML roles, plus internships where I can build GenAI solutions and agentic workflows.</p></details>
+          <details><summary>2. Are you open to relocation or remote work?</summary><p>Yes. I'm based in Kerala, India, and open to both relocation and remote roles.</p></details>
+          <details><summary>3. What is your main tech stack?</summary><p>Python with PyTorch, YOLOv8 and OpenCV for AI; Django REST Framework and React for the web; MySQL for data. I also work in Java, C/C++, PHP, JavaScript and TypeScript.</p></details>
+          <details><summary>4. How do you make sure your projects work?</summary><p>I design with UML and DFDs, then test at the unit, integration and system level. My two projects have 35 written test cases between them, including security checks.</p></details>
+          <details><summary>5. How can I get in touch?</summary><p>Email ibinpgeorge@gmail.com, use the form below, or message me on LinkedIn.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="sec contact" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <form class="form" id="contactForm">
+            <div class="form-top">Ibin<sup>®</sup></div>
+            <div class="form-body">
+              <h3>Reach out to me</h3>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" placeholder="Jane Smith" required />
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" placeholder="jane@company.com" required />
+              <label for="cf-msg">Message</label>
+              <textarea id="cf-msg" name="message" rows="4" placeholder="Tell me about the role or project" required></textarea>
+              <button type="submit">Send message</button>
+              <p class="form-note" id="formNote">Opens your email app with the message ready to send.</p>
+            </div>
+          </form>
+          <div class="contact-copy">
+            <span class="chip glass"><i class="dot"></i>Open to work</span>
+            <h2 class="display light">Let's build <span>together</span></h2>
+            <p class="cc-sub"><span class="spark">✦</span> AI-driven solutions</p>
+            <p>Hiring for an entry-level software, full-stack or AI/ML role? I'd love to hear about it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="ft-top">
+        <div class="ft-about">
+          <p>Focused on building <strong>intelligent, reliable software</strong> that blends machine learning with clean full-stack engineering.</p>
+          <a href="mailto:ibinpgeorge@gmail.com" class="ft-mail">ibinpgeorge@gmail.com</a>
+        </div>
+        <div class="ft-cols">
+          <ul><li class="ft-h">Navigation</li><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+          <ul><li class="ft-h">Connect</li><li><a href="https://linkedin.com/in/ibin-p-george" target="_blank" rel="noopener">LinkedIn ↗</a></li><li><a href="mailto:ibinpgeorge@gmail.com">Email ↗</a></li><li><a href="Ibin_P_George_CV.pdf" download>Resume ↗</a></li></ul>
+        </div>
+      </div>
+      <p class="ft-giant" aria-hidden="true">Ibin George<sup>®</sup></p>
+    </div>
+    <div class="ft-bar"><span>© <span id="year"></span> Ibin P George. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
